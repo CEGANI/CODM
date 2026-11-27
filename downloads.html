@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Downloads — COD HUB</title>
+  <meta name="description"
+    content="Browse Call of Duty hub downloads, watch inline video previews, and open dedicated details pages.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Navigation Bar with Dropdown Menus -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="COD HUB Home">
+        <span class="brand-accent" aria-hidden="true">COD</span>
+        <span class="brand-name">HUB</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger is-active" aria-expanded="false">
+              Downloads <span class="chevron" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="downloads.html" aria-current="page">All Downloads</a></li>
+              <li><a href="file-1.html">File 1 Details</a></li>
+              <li><a href="file-2.html">File 2 Details</a></li>
+              <li><a href="file-3.html">File 3 Details</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="history.html" class="nav-link">History</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="story.html" class="nav-link">Story</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="creators.html" class="nav-link">Creators</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+              Guides <span class="chevron" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="guides.html">All Guides</a></li>
+              <li><a href="guides.html#beginner">Beginner Guide</a></li>
+              <li><a href="guides.html#loadouts">Best Loadouts &amp; Holds</a></li>
+              <li><a href="guides.html#tips">Pro Tips</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">FEATURED LIBRARY</span>
+        <h1>Downloads</h1>
+        <p class="section-subtitle">
+          Watch each preview inline right here on the page before clicking Download to visit its dedicated details page.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="downloads-grid">
+          <!-- ========== DOWNLOAD ITEM TEMPLATE START (Duplicate this <article> for File 4, File 5, etc.) ========== -->
+          <article class="download-card">
+            <div class="download-head">
+              <span class="item-index">01</span>
+              <h2>File 1</h2>
+            </div>
+
+            <p class="download-desc">
+              Placeholder short description for File 1. Replace this text with a quick summary of what this file includes
+              and why visitors should check it out.
+            </p>
+
+            <div class="preview-block">
+              <span class="preview-label">Preview</span>
+              <div class="video-frame">
+                <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
+                  controlsList="nofullscreen nodownload" disablePictureInPicture>
+                  <!-- EDIT VIDEO FILE PATH BELOW -->
+                  <source src="videos/file-1-preview.mp4" type="video/mp4">
+                  Your browser does not support inline HTML5 video.
+                </video>
+              </div>
+              <p class="video-hint">Video source: <code>videos/file-1-preview.mp4</code></p>
+            </div>
+
+            <div class="download-actions">
+              <!-- REDIRECTS TO DEDICATED DETAILS PAGE (DOES NOT START DOWNLOAD) -->
+              <a href="file-1.html" class="btn btn-primary btn-full">Download</a>
+            </div>
+          </article>
+          <!-- ========== DOWNLOAD ITEM TEMPLATE END ========== -->
+
+          <!-- ========== DOWNLOAD ITEM TEMPLATE START ========== -->
+          <article class="download-card">
+            <div class="download-head">
+              <span class="item-index">02</span>
+              <h2>File 2</h2>
+            </div>
+
+            <p class="download-desc">
+              Placeholder short description for File 2. Add a concise overview here so visitors know what to expect
+              before clicking through.
+            </p>
+
+            <div class="preview-block">
+              <span class="preview-label">Preview</span>
+              <div class="video-frame">
+                <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
+                  controlsList="nofullscreen nodownload" disablePictureInPicture>
+                  <!-- EDIT VIDEO FILE PATH BELOW -->
+                  <source src="videos/file-2-preview.mp4" type="video/mp4">
+                  Your browser does not support inline HTML5 video.
+                </video>
+              </div>
+              <p class="video-hint">Video source: <code>videos/file-2-preview.mp4</code></p>
+            </div>
+
+            <div class="download-actions">
+              <!-- REDIRECTS TO DEDICATED DETAILS PAGE (DOES NOT START DOWNLOAD) -->
+              <a href="file-2.html" class="btn btn-primary btn-full">Download</a>
+            </div>
+          </article>
+          <!-- ========== DOWNLOAD ITEM TEMPLATE END ========== -->
+
+          <!-- ========== DOWNLOAD ITEM TEMPLATE START ========== -->
+          <article class="download-card">
+            <div class="download-head">
+              <span class="item-index">03</span>
+              <h2>File 3</h2>
+            </div>
+
+            <p class="download-desc">
+              Placeholder short description for File 3. Swap this placeholder with your own description and upload your
+              matching preview clip.
+            </p>
+
+            <div class="preview-block">
+              <span class="preview-label">Preview</span>
+              <div class="video-frame">
+                <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
+                  controlsList="nofullscreen nodownload" disablePictureInPicture>
+                  <!-- EDIT VIDEO FILE PATH BELOW -->
+                  <source src="videos/file-3-preview.mp4" type="video/mp4">
+                  Your browser does not support inline HTML5 video.
+                </video>
+              </div>
+              <p class="video-hint">Video source: <code>videos/file-3-preview.mp4</code></p>
+            </div>
+
+            <div class="download-actions">
+              <!-- REDIRECTS TO DEDICATED DETAILS PAGE (DOES NOT START DOWNLOAD) -->
+              <a href="file-3.html" class="btn btn-primary btn-full">Download</a>
+            </div>
+          </article>
+          <!-- ========== DOWNLOAD ITEM TEMPLATE END ========== -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-accent">COD</span>
+        <span>HUB &mdash; Downloads Library</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="downloads.html">Downloads</a>
+        <a href="history.html">History</a>
+        <a href="story.html">Story</a>
+        <a href="creators.html">Creators</a>
+        <a href="guides.html">Guides</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

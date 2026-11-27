@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guides — COD HUB</title>
+  <meta name="description"
+    content="Call of Duty beginner guide, best loadouts and map holds, and practical tips for winning more gunfights.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Navigation Bar with Dropdown Menus -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="COD HUB Home">
+        <span class="brand-accent" aria-hidden="true">COD</span>
+        <span class="brand-name">HUB</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+              Downloads <span class="chevron" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="downloads.html">All Downloads</a></li>
+              <li><a href="file-1.html">File 1 Details</a></li>
+              <li><a href="file-2.html">File 2 Details</a></li>
+              <li><a href="file-3.html">File 3 Details</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="history.html" class="nav-link">History</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="story.html" class="nav-link">Story</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="creators.html" class="nav-link">Creators</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger is-active" aria-expanded="false">
+              Guides <span class="chevron" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="guides.html" aria-current="page">All Guides</a></li>
+              <li><a href="guides.html#beginner">Beginner Guide</a></li>
+              <li><a href="guides.html#loadouts">Best Loadouts &amp; Holds</a></li>
+              <li><a href="guides.html#tips">Pro Tips</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">PLAYBOOK</span>
+        <h1>Guides, Loadouts &amp; Tips</h1>
+        <p class="section-subtitle">
+          Practical fundamentals to help new and returning players win more gunfights and control the map.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="guides-grid">
+          <article id="beginner" class="guide-card">
+            <span class="guide-badge">01 / BEGINNER GUIDE</span>
+            <h2>Start With Clean Settings &amp; Map Sense</h2>
+            <ul class="guide-list">
+              <li><strong>Adjust FOV &amp; Sensitivity:</strong> Raise Field of View slightly for wider peripheral vision, and pick a sensitivity where you can comfortably snap 180 degrees without overshooting.</li>
+              <li><strong>Read the Minimap:</strong> Glance at the minimap after every engagement to spot teammate positions and predict where enemy spawns are shifting.</li>
+              <li><strong>Play Cover-to-Cover:</strong> Avoid sprinting through open lanes; move from head-glitch or hard cover to the next piece of cover.</li>
+            </ul>
+          </article>
+
+          <article id="loadouts" class="guide-card">
+            <span class="guide-badge">02 / BEST LOADOUTS &amp; HOLDS</span>
+            <h2>Balanced Builds &amp; Key Map Holds</h2>
+            <ul class="guide-list">
+              <li><strong>Flex Assault Rifle:</strong> Pair a low-recoil AR (optic + recoil control barrel + extended mag) with a fast-handling backup or launcher for mid-range lane control.</li>
+              <li><strong>Aggressive SMG:</strong> Prioritize ADS speed, sprint-to-fire time, and strafe mobility to clear tight buildings and contest hardpoints.</li>
+              <li><strong>Anchor Holds:</strong> On Hardpoint or Domination, hold power angles behind waist-high cover overlooking the next objective rotation rather than sitting exposed inside the hill.</li>
+            </ul>
+          </article>
+
+          <article id="tips" class="guide-card">
+            <span class="guide-badge">03 / TACTICAL TIPS</span>
+            <h2>Win More 1v1 Gunfights</h2>
+            <ul class="guide-list">
+              <li><strong>Crosshair Centering:</strong> Keep your reticle aimed at chest/head height around every corner before you peek so your first shot lands faster.</li>
+              <li><strong>Lead With Utility:</strong> Use stun, flash, or smoke grenades to break entrenched defenders instead of dry-peeking sniper lanes.</li>
+              <li><strong>Reload Discipline:</strong> Duck behind cover before reloading and avoid habitual reloads after firing only a few bullets.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-accent">COD</span>
+        <span>HUB &mdash; Guides &amp; Loadouts</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="downloads.html">Downloads</a>
+        <a href="history.html">History</a>
+        <a href="story.html">Story</a>
+        <a href="creators.html">Creators</a>
+        <a href="guides.html">Guides</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

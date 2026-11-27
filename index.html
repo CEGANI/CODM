@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>COD HUB — Downloads, History, Creators &amp; Guides</title>
+  <title>COD HUB — Home</title>
   <meta name="description"
-    content="Your complete Call of Duty hub featuring previewable downloads, franchise timeline, top content creators, and tactical guides.">
+    content="Your Call of Duty community hub. Use the navigation bar to explore Downloads, Franchise History, Content Creators, and Tactical Guides.">
   <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -14,7 +14,7 @@
   <!-- Navigation Bar with Dropdown Menus -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand" aria-label="COD HUB Home">
+      <a href="index.html" class="brand" aria-label="COD HUB Home">
         <span class="brand-accent" aria-hidden="true">COD</span>
         <span class="brand-name">HUB</span>
       </a>
@@ -29,7 +29,7 @@
       <nav class="site-nav" id="primary-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
           <li class="nav-item">
-            <a href="#home" class="nav-link">Home</a>
+            <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
           </li>
 
           <li class="nav-item has-dropdown">
@@ -37,7 +37,7 @@
               Downloads <span class="chevron" aria-hidden="true">&#9662;</span>
             </button>
             <ul class="dropdown-menu">
-              <li><a href="#downloads">All Downloads</a></li>
+              <li><a href="downloads.html">All Downloads</a></li>
               <li><a href="file-1.html">File 1 Details</a></li>
               <li><a href="file-2.html">File 2 Details</a></li>
               <li><a href="file-3.html">File 3 Details</a></li>
@@ -45,11 +45,15 @@
           </li>
 
           <li class="nav-item">
-            <a href="#history" class="nav-link">History</a>
+            <a href="history.html" class="nav-link">History</a>
           </li>
 
           <li class="nav-item">
-            <a href="#creators" class="nav-link">Creators</a>
+            <a href="story.html" class="nav-link">Story</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="creators.html" class="nav-link">Creators</a>
           </li>
 
           <li class="nav-item has-dropdown">
@@ -57,9 +61,10 @@
               Guides <span class="chevron" aria-hidden="true">&#9662;</span>
             </button>
             <ul class="dropdown-menu">
-              <li><a href="#guides-beginner">Beginner Guide</a></li>
-              <li><a href="#guides-loadouts">Best Loadouts &amp; Holds</a></li>
-              <li><a href="#guides-tips">Pro Tips</a></li>
+              <li><a href="guides.html">All Guides</a></li>
+              <li><a href="guides.html#beginner">Beginner Guide</a></li>
+              <li><a href="guides.html#loadouts">Best Loadouts &amp; Holds</a></li>
+              <li><a href="guides.html#tips">Pro Tips</a></li>
             </ul>
           </li>
         </ul>
@@ -68,19 +73,16 @@
   </header>
 
   <main>
-    <!-- HOME SECTION -->
-    <section id="home" class="hero">
+    <!-- HOME PAGE CONTENT ONLY -->
+    <section class="hero">
       <div class="container hero-inner">
         <span class="eyebrow">CALL OF DUTY COMMUNITY HUB</span>
-        <h1>Everything Call of Duty, <span class="text-highlight">all in one place.</span></h1>
+        <h1>Everything Call of Duty, <span class="text-highlight">built for players.</span></h1>
         <p class="hero-lead">
-          Explore our featured download library with inline video previews, revisit the franchise timeline since 2003,
-          discover top Call of Duty creators, and sharpen your gameplay with practical guides.
+          Welcome to COD HUB — a dedicated home for Call of Duty players across console, PC, and Call of Duty: Mobile.
+          Use the navigation bar at the top to jump into our Downloads library, Franchise History, Content Creators, and
+          Tactical Guides.
         </p>
-        <div class="hero-actions">
-          <a href="#downloads" class="btn btn-primary">Explore Downloads</a>
-          <a href="#guides" class="btn btn-outline">Read Guides</a>
-        </div>
 
         <div class="hero-stats" role="list">
           <div class="stat-item" role="listitem">
@@ -88,317 +90,65 @@
             <span class="stat-label">Franchise Created</span>
           </div>
           <div class="stat-item" role="listitem">
-            <span class="stat-value">Inline</span>
-            <span class="stat-label">Video Previews</span>
+            <span class="stat-value">Multiplayer &amp; BR</span>
+            <span class="stat-label">Core Modes &amp; Zombies</span>
           </div>
           <div class="stat-item" role="listitem">
-            <span class="stat-value">4 Pillars</span>
-            <span class="stat-label">Downloads, History, Creators &amp; Guides</span>
+            <span class="stat-value">6 Pages</span>
+            <span class="stat-label">Organized via Top Navigation</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- DOWNLOADS SECTION (MAIN FEATURE - REUSABLE TEMPLATE) -->
-    <section id="downloads" class="section section-bordered">
+    <section class="section">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="eyebrow">FEATURED LIBRARY</span>
-            <h2>Downloads</h2>
+            <span class="eyebrow">ABOUT CALL OF DUTY</span>
+            <h2>What This Hub Covers</h2>
             <p class="section-subtitle">
-              Watch each preview inline before opening its dedicated details page for full specs and the download link.
+              From the original 2003 World War II campaigns to modern cross-play Multiplayer, Warzone, and Call of
+              Duty: Mobile, Call of Duty has shaped competitive first-person shooters for over two decades.
             </p>
           </div>
         </div>
 
-        <div class="downloads-grid">
-          <!-- ========== DOWNLOAD ITEM TEMPLATE START (Duplicate this <article> for File 4, File 5, etc.) ========== -->
-          <article class="download-card">
-            <div class="download-head">
-              <span class="item-index">01</span>
-              <h3>File 1</h3>
-            </div>
-
-            <p class="download-desc">
-              Placeholder short description for File 1. Replace this text with a quick summary of what this file includes
-              and why visitors should check it out.
+        <div class="overview-grid">
+          <article class="overview-card">
+            <span class="guide-badge">01 / DOWNLOADS</span>
+            <h3>Previewable File Library</h3>
+            <p>
+              Watch inline preview clips before visiting each file's dedicated details page. Open <strong>Downloads</strong>
+              from the navigation bar above to browse every release.
             </p>
-
-            <div class="preview-block">
-              <span class="preview-label">Preview</span>
-              <div class="video-frame">
-                <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
-                  controlsList="nofullscreen nodownload" disablePictureInPicture>
-                  <!-- EDIT VIDEO FILE PATH BELOW -->
-                  <source src="videos/file-1-preview.mp4" type="video/mp4">
-                  Your browser does not support inline HTML5 video.
-                </video>
-              </div>
-              <p class="video-hint">Video source: <code>videos/file-1-preview.mp4</code></p>
-            </div>
-
-            <div class="download-actions">
-              <!-- REDIRECTS TO DEDICATED DETAILS PAGE (DOES NOT START DOWNLOAD) -->
-              <a href="file-1.html" class="btn btn-primary btn-full">Download</a>
-            </div>
           </article>
-          <!-- ========== DOWNLOAD ITEM TEMPLATE END ========== -->
 
-          <!-- ========== DOWNLOAD ITEM TEMPLATE START ========== -->
-          <article class="download-card">
-            <div class="download-head">
-              <span class="item-index">02</span>
-              <h3>File 2</h3>
-            </div>
-
-            <p class="download-desc">
-              Placeholder short description for File 2. Add a concise overview here so visitors know what to expect
-              before clicking through.
+          <article class="overview-card">
+            <span class="guide-badge">02 / HISTORY</span>
+            <h3>Two Decades of CoD</h3>
+            <p>
+              Follow how Infinity Ward, Treyarch, and partner studios evolved the series from 2003 to today. Select
+              <strong>History</strong> in the navigation bar to read the full timeline.
             </p>
-
-            <div class="preview-block">
-              <span class="preview-label">Preview</span>
-              <div class="video-frame">
-                <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
-                  controlsList="nofullscreen nodownload" disablePictureInPicture>
-                  <!-- EDIT VIDEO FILE PATH BELOW -->
-                  <source src="videos/file-2-preview.mp4" type="video/mp4">
-                  Your browser does not support inline HTML5 video.
-                </video>
-              </div>
-              <p class="video-hint">Video source: <code>videos/file-2-preview.mp4</code></p>
-            </div>
-
-            <div class="download-actions">
-              <!-- REDIRECTS TO DEDICATED DETAILS PAGE (DOES NOT START DOWNLOAD) -->
-              <a href="file-2.html" class="btn btn-primary btn-full">Download</a>
-            </div>
           </article>
-          <!-- ========== DOWNLOAD ITEM TEMPLATE END ========== -->
 
-          <!-- ========== DOWNLOAD ITEM TEMPLATE START ========== -->
-          <article class="download-card">
-            <div class="download-head">
-              <span class="item-index">03</span>
-              <h3>File 3</h3>
-            </div>
-
-            <p class="download-desc">
-              Placeholder short description for File 3. Swap this placeholder with your own description and upload your
-              matching preview clip.
+          <article class="overview-card">
+            <span class="guide-badge">03 / CREATORS &amp; GUIDES</span>
+            <h3>Community &amp; Playbooks</h3>
+            <p>
+              Discover top Call of Duty creators and sharpen your aim, movement, and map holds using our dedicated
+              <strong>Creators</strong> and <strong>Guides</strong> pages in the menu.
             </p>
-
-            <div class="preview-block">
-              <span class="preview-label">Preview</span>
-              <div class="video-frame">
-                <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
-                  controlsList="nofullscreen nodownload" disablePictureInPicture>
-                  <!-- EDIT VIDEO FILE PATH BELOW -->
-                  <source src="videos/file-3-preview.mp4" type="video/mp4">
-                  Your browser does not support inline HTML5 video.
-                </video>
-              </div>
-              <p class="video-hint">Video source: <code>videos/file-3-preview.mp4</code></p>
-            </div>
-
-            <div class="download-actions">
-              <!-- REDIRECTS TO DEDICATED DETAILS PAGE (DOES NOT START DOWNLOAD) -->
-              <a href="file-3.html" class="btn btn-primary btn-full">Download</a>
-            </div>
           </article>
-          <!-- ========== DOWNLOAD ITEM TEMPLATE END ========== -->
-        </div>
-      </div>
-    </section>
 
-    <!-- HISTORY & TIMELINE SECTION -->
-    <section id="history" class="section section-bordered">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="eyebrow">FRANCHISE ORIGINS</span>
-            <h2>History &amp; Timeline</h2>
-            <p class="section-subtitle">
-              Created in 2003 by Infinity Ward and published by Activision, Call of Duty grew from a PC World War II
-              shooter into one of gaming's biggest franchises.
+          <article class="overview-card">
+            <span class="guide-badge">04 / FEATURE STORY</span>
+            <h3>From Garage to Billion Downloads</h3>
+            <p>
+              Read how four Atari programmers founded Activision in 1979 and how TiMi Studio Group brought Call of
+              Duty: Mobile to a billion downloads on <strong>Story</strong>.
             </p>
-          </div>
-        </div>
-
-        <ol class="timeline">
-          <li class="timeline-item">
-            <span class="timeline-year">2003</span>
-            <div class="timeline-content">
-              <h3>The Original Launch</h3>
-              <p>
-                Infinity Ward released the first <em>Call of Duty</em> on PC in October 2003, focusing on squad-based
-                World War II campaigns across American, British, and Soviet perspectives.
-              </p>
-            </div>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-year">2007</span>
-            <div class="timeline-content">
-              <h3>Modern Warfare Reshapes Multiplayer</h3>
-              <p>
-                <em>Call of Duty 4: Modern Warfare</em> shifted to a contemporary setting and introduced Create-a-Class,
-                perks, killstreaks, and persistent XP progression that set the standard for modern shooters.
-              </p>
-            </div>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-year">2008 &ndash; 2012</span>
-            <div class="timeline-content">
-              <h3>Zombies, MW2 &amp; Black Ops Era</h3>
-              <p>
-                Treyarch introduced the Zombies mode in <em>World at War</em> (2008), followed by blockbuster multiplayer
-                milestones in <em>Modern Warfare 2</em> (2009), <em>Black Ops</em> (2010), and <em>Black Ops II</em> (2012).
-              </p>
-            </div>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-year">2019</span>
-            <div class="timeline-content">
-              <h3>Cross-Play &amp; Call of Duty: Mobile</h3>
-              <p>
-                <em>Modern Warfare (2019)</em> brought a new engine, Gunsmith customization, and cross-platform play,
-                while <em>Call of Duty: Mobile</em> brought iconic maps and modes to smartphones worldwide.
-              </p>
-            </div>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-year">2020 &ndash; Present</span>
-            <div class="timeline-content">
-              <h3>Warzone &amp; Unified Seasonal Ecosystems</h3>
-              <p>
-                Free-to-play battle royale <em>Call of Duty: Warzone</em> launched in 2020, connecting annual titles
-                through shared seasonal progression, ranked playlists, and global esports.
-              </p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- CONTENT CREATORS SECTION -->
-    <section id="creators" class="section section-bordered">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="eyebrow">COMMUNITY VOICES</span>
-            <h2>CoD Content Creators</h2>
-            <p class="section-subtitle">
-              Popular creators known for competitive highlights, weapon testing, Warzone drops, and Call of Duty Mobile
-              mastery.
-            </p>
-          </div>
-        </div>
-
-        <div class="creators-grid">
-          <article class="creator-card">
-            <div class="creator-top">
-              <span class="creator-tag">Competitive / Variety</span>
-            </div>
-            <h3>Scump</h3>
-            <p>World Champion and longtime face of competitive Call of Duty, known for watch parties and multiplayer streams.</p>
-            <span class="creator-platform">YouTube &bull; Twitch</span>
-          </article>
-
-          <article class="creator-card">
-            <div class="creator-top">
-              <span class="creator-tag">Stats &amp; Loadouts</span>
-            </div>
-            <h3>JGOD</h3>
-            <p>Deep-dive weapon testing, TTK breakdowns, patch-note analysis, and practical Warzone class builds.</p>
-            <span class="creator-platform">YouTube &bull; Twitch</span>
-          </article>
-
-          <article class="creator-card">
-            <div class="creator-top">
-              <span class="creator-tag">Warzone / High-Kill</span>
-            </div>
-            <h3>Swagg</h3>
-            <p>Fast-paced Warzone gameplay, aggressive movement showcases, and daily meta loadout experiments.</p>
-            <span class="creator-platform">YouTube &bull; Twitch</span>
-          </article>
-
-          <article class="creator-card">
-            <div class="creator-top">
-              <span class="creator-tag">COD Mobile</span>
-            </div>
-            <h3>iFerg</h3>
-            <p>One of the biggest Call of Duty: Mobile creators, covering ranked grinds, challenges, and weapon builds.</p>
-            <span class="creator-platform">YouTube</span>
-          </article>
-
-          <article class="creator-card">
-            <div class="creator-top">
-              <span class="creator-tag">COD Mobile / Esports</span>
-            </div>
-            <h3>Bobby Plays</h3>
-            <p>Daily COD Mobile news, tournament casting, community reactions, and ranked gameplay breakdowns.</p>
-            <span class="creator-platform">YouTube &bull; Twitch</span>
-          </article>
-
-          <article class="creator-card">
-            <div class="creator-top">
-              <span class="creator-tag">Tactical / Coaching</span>
-            </div>
-            <h3>TeeP</h3>
-            <p>Former pro player sharing high-IQ team positioning, map rotations, and calm clutch decision-making.</p>
-            <span class="creator-platform">Twitch &bull; YouTube</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- GUIDES SECTION -->
-    <section id="guides" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="eyebrow">PLAYBOOK</span>
-            <h2>Guides, Loadouts &amp; Tips</h2>
-            <p class="section-subtitle">
-              Practical fundamentals to help new and returning players win more gunfights and control the map.
-            </p>
-          </div>
-        </div>
-
-        <div class="guides-grid">
-          <article id="guides-beginner" class="guide-card">
-            <span class="guide-badge">01 / BEGINNER GUIDE</span>
-            <h3>Start With Clean Settings &amp; Map Sense</h3>
-            <ul class="guide-list">
-              <li><strong>Adjust FOV &amp; Sensitivity:</strong> Raise Field of View slightly for wider peripheral vision, and pick a sensitivity where you can comfortably snap 180 degrees without overshooting.</li>
-              <li><strong>Read the Minimap:</strong> Glance at the minimap after every engagement to spot teammate positions and predict where enemy spawns are shifting.</li>
-              <li><strong>Play Cover-to-Cover:</strong> Avoid sprinting through open lanes; move from head-glitch or hard cover to the next piece of cover.</li>
-            </ul>
-          </article>
-
-          <article id="guides-loadouts" class="guide-card">
-            <span class="guide-badge">02 / BEST LOADOUTS &amp; HOLDS</span>
-            <h3>Balanced Builds &amp; Key Map Holds</h3>
-            <ul class="guide-list">
-              <li><strong>Flex Assault Rifle:</strong> Pair a low-recoil AR (optic + recoil control barrel + extended mag) with a fast-handling backup or launcher for mid-range lane control.</li>
-              <li><strong>Aggressive SMG:</strong> Prioritize ADS speed, sprint-to-fire time, and strafe mobility to clear tight buildings and contest hardpoints.</li>
-              <li><strong>Anchor Holds:</strong> On Hardpoint or Domination, hold power angles behind waist-high cover overlooking the next objective rotation rather than sitting exposed inside the hill.</li>
-            </ul>
-          </article>
-
-          <article id="guides-tips" class="guide-card">
-            <span class="guide-badge">03 / TACTICAL TIPS</span>
-            <h3>Win More 1v1 Gunfights</h3>
-            <ul class="guide-list">
-              <li><strong>Crosshair Centering:</strong> Keep your reticle aimed at chest/head height around every corner before you peek so your first shot lands faster.</li>
-              <li><strong>Lead With Utility:</strong> Use stun, flash, or smoke grenades to break entrenched defenders instead of dry-peeking sniper lanes.</li>
-              <li><strong>Reload Discipline:</strong> Duck behind cover before reloading and avoid habitual reloads after firing only a few bullets.</li>
-            </ul>
           </article>
         </div>
       </div>
@@ -409,14 +159,15 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <span class="brand-accent">COD</span>
-        <span>HUB &mdash; Unofficial Community Resource &amp; Download Template</span>
+        <span>HUB &mdash; Call of Duty Community Hub</span>
       </div>
       <nav class="footer-links" aria-label="Footer Navigation">
-        <a href="#home">Home</a>
-        <a href="#downloads">Downloads</a>
-        <a href="#history">History</a>
-        <a href="#creators">Creators</a>
-        <a href="#guides">Guides</a>
+        <a href="index.html">Home</a>
+        <a href="downloads.html">Downloads</a>
+        <a href="history.html">History</a>
+        <a href="story.html">Story</a>
+        <a href="creators.html">Creators</a>
+        <a href="guides.html">Guides</a>
       </nav>
     </div>
   </footer>

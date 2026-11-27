@@ -1,113 +1,89 @@
 (() => {
-  const hero = document.getElementById('hero');
-  const remixBtn = document.getElementById('remix-bg-btn');
-  const filterButtons = document.querySelectorAll('.filter-btn');
-  const stashCards = document.querySelectorAll('#stash-grid .stash-card');
-  const hypeButtons = document.querySelectorAll('.hype-btn');
-  const peekButtons = document.querySelectorAll('.open-preview');
-  const rollQuestBtn = document.getElementById('roll-quest-btn');
-  const questOutput = document.getElementById('quest-output');
-  const shoutoutForm = document.getElementById('shoutout-form');
-  const notesBoard = document.getElementById('notes-board');
-  const toast = document.getElementById('toast');
+  const navToggle = document.getElementById('nav-toggle');
+  const primaryNav = document.getElementById('primary-nav');
+  const dropdownItems = document.querySelectorAll('.nav-item.has-dropdown');
+  const previewVideos = document.querySelectorAll('.preview-video');
 
-  const bgModes = ['split', 'stripes', 'diagonal'];
-  let bgIndex = 0;
-  let toastTimer = null;
-
-  const sideQuests = [
-    'Build a tiny webpage with only 1 button and make it do something wildly dramatic.',
-    'Draw your favorite snack using nothing but HTML divs and pure CSS.',
-    'Make a fake movie poster using only white, black, and yellow.',
-    'Write a 30-second chiptune beat and loop it while you clean your desk.',
-    'Redesign the most boring app you use today to look like a punk zine.',
-    'Challenge a friend to a 3-round best-of-five click speed duel.'
-  ];
-
-  function showToast(message) {
-    if (!toast) return;
-    toast.textContent = message;
-    toast.hidden = false;
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => {
-      toast.hidden = true;
-    }, 2800);
-  }
-
-  if (remixBtn && hero) {
-    remixBtn.addEventListener('click', () => {
-      bgIndex = (bgIndex + 1) % bgModes.length;
-      const nextMode = bgModes[bgIndex];
-      hero.dataset.bgMode = nextMode;
-      showToast(`Background switched to ${nextMode.toUpperCase()} mode!`);
+  function closeAllDropdowns(exceptItem = null) {
+    dropdownItems.forEach((item) => {
+      if (item === exceptItem) return;
+      item.classList.remove('is-open');
+      const trigger = item.querySelector('.dropdown-trigger');
+      if (trigger) trigger.setAttribute('aria-expanded', 'false');
     });
   }
 
-  filterButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-      const target = button.dataset.filter;
-      filterButtons.forEach((btn) => btn.classList.remove('is-active'));
-      button.classList.add('is-active');
+  if (navToggle && primaryNav) {
+    navToggle.addEventListener('click', () => {
+      const willOpen = !primaryNav.classList.contains('is-open');
+      primaryNav.classList.toggle('is-open', willOpen);
+      navToggle.setAttribute('aria-expanded', String(willOpen));
+      if (!willOpen) closeAllDropdowns();
+    });
+  }
 
-      stashCards.forEach((card) => {
-        const matches = target === 'all' || card.dataset.category === target;
-        card.hidden = !matches;
+  dropdownItems.forEach((item) => {
+    const trigger = item.querySelector('.dropdown-trigger');
+    if (!trigger) return;
+
+    trigger.addEventListener('click', (event) => {
+      event.stopPropagation();
+      const willOpen = !item.classList.contains('is-open');
+      closeAllDropdowns(item);
+      item.classList.toggle('is-open', willOpen);
+      trigger.setAttribute('aria-expanded', String(willOpen));
+    });
+
+    // Allow hover open on desktop pointers while keeping click toggle reliable
+    item.addEventListener('mouseenter', () => {
+      if (window.innerWidth > 860) {
+        closeAllDropdowns(item);
+        item.classList.add('is-open');
+        trigger.setAttribute('aria-expanded', 'true');
+      }
+    });
+
+    item.addEventListener('mouseleave', () => {
+      if (window.innerWidth > 860) {
+        item.classList.remove('is-open');
+        trigger.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+
+  // Close mobile nav & dropdowns when a menu link is chosen
+  if (primaryNav) {
+    primaryNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        closeAllDropdowns();
+        primaryNav.classList.remove('is-open');
+        if (navToggle) navToggle.setAttribute('aria-expanded', 'false');
       });
     });
-  });
-
-  hypeButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-      const countEl = button.querySelector('.hype-count');
-      if (!countEl) return;
-      const next = Number(countEl.textContent || '0') + 1;
-      countEl.textContent = String(next);
-      showToast('Hype boosted!');
-    });
-  });
-
-  peekButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-      const title = button.dataset.title || 'This drop';
-      showToast(`${title} is ready to customize with your own link!`);
-    });
-  });
-
-  if (rollQuestBtn && questOutput) {
-    rollQuestBtn.addEventListener('click', () => {
-      const current = questOutput.textContent.trim();
-      const choices = sideQuests.filter((q) => q !== current);
-      const picked = choices[Math.floor(Math.random() * choices.length)];
-      questOutput.textContent = picked;
-    });
   }
 
-  if (shoutoutForm && notesBoard) {
-    let toggleColor = false;
-    shoutoutForm.addEventListener('submit', (event) => {
+  document.addEventListener('click', (event) => {
+    if (!event.target.closest('.site-header')) {
+      closeAllDropdowns();
+      if (primaryNav) primaryNav.classList.remove('is-open');
+      if (navToggle) navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      closeAllDropdowns();
+      if (primaryNav) primaryNav.classList.remove('is-open');
+      if (navToggle) navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Keep preview videos strictly inline and never fullscreen
+  previewVideos.forEach((video) => {
+    video.setAttribute('playsinline', '');
+    video.setAttribute('webkit-playsinline', '');
+    video.addEventListener('webkitbeginfullscreen', (event) => {
       event.preventDefault();
-      const nameInput = document.getElementById('shout-name');
-      const msgInput = document.getElementById('shout-msg');
-      const handle = nameInput.value.trim().replace(/^@+/, '');
-      const message = msgInput.value.trim();
-      if (!handle || !message) return;
-
-      const note = document.createElement('article');
-      note.className = `note-card ${toggleColor ? 'note-yellow' : 'note-white'}`;
-      toggleColor = !toggleColor;
-
-      const p = document.createElement('p');
-      p.className = 'note-body';
-      p.textContent = `"${message}"`;
-
-      const author = document.createElement('span');
-      author.className = 'note-author';
-      author.textContent = `@${handle}`;
-
-      note.append(p, author);
-      notesBoard.prepend(note);
-      shoutoutForm.reset();
-      showToast('Pinned your note to the wall!');
     });
-  }
+  });
 })();

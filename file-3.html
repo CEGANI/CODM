@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File 3 — Download Details | COD HUB</title>
+  <meta name="description" content="Dedicated details page, inline preview video, and final download link for File 3.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Navigation Bar with Dropdown Menus -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="COD HUB Home">
+        <span class="brand-accent" aria-hidden="true">COD</span>
+        <span class="brand-name">HUB</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger is-active" aria-expanded="false">
+              Downloads <span class="chevron" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="downloads.html">All Downloads</a></li>
+              <li><a href="file-1.html">File 1 Details</a></li>
+              <li><a href="file-2.html">File 2 Details</a></li>
+              <li><a href="file-3.html" aria-current="page">File 3 Details</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="history.html" class="nav-link">History</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="story.html" class="nav-link">Story</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="creators.html" class="nav-link">Creators</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+              Guides <span class="chevron" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="guides.html">All Guides</a></li>
+              <li><a href="guides.html#beginner">Beginner Guide</a></li>
+              <li><a href="guides.html#loadouts">Best Loadouts &amp; Holds</a></li>
+              <li><a href="guides.html#tips">Pro Tips</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="details-main">
+    <div class="container">
+      <a href="downloads.html" class="breadcrumb">&larr; Back to All Downloads</a>
+
+      <div class="details-layout">
+        <!-- Main Content: Title, Description, Preview Video, Extra Details -->
+        <section class="details-card">
+          <span class="eyebrow">FILE DETAILS &bull; 03</span>
+          <!-- EDIT TITLE BELOW -->
+          <h1>File 3</h1>
+
+          <!-- EDIT DESCRIPTION BELOW -->
+          <p class="details-desc">
+            Placeholder description for File 3. Replace this paragraph with a full explanation of what this file does,
+            who it is for, and what visitors should know before downloading.
+          </p>
+
+          <div class="preview-block">
+            <span class="preview-label">Preview</span>
+            <div class="video-frame">
+              <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
+                controlsList="nofullscreen nodownload" disablePictureInPicture>
+                <!-- EDIT PREVIEW VIDEO PATH BELOW -->
+                <source src="videos/file-3-preview.mp4" type="video/mp4">
+                Your browser does not support inline HTML5 video.
+              </video>
+            </div>
+            <p class="video-hint">Video source: <code>videos/file-3-preview.mp4</code></p>
+          </div>
+
+          <div class="details-info">
+            <h2>More Details &amp; Notes</h2>
+            <!-- EDIT DETAILED NOTES BELOW -->
+            <ul class="guide-list">
+              <li><strong>Overview:</strong> Placeholder bullet 1 — describe features, included items, or setup steps.</li>
+              <li><strong>Compatibility:</strong> Placeholder bullet 2 — list supported game versions or platforms.</li>
+              <li><strong>Changelog:</strong> Placeholder bullet 3 — note recent updates or fixes for File 3.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Sidebar: File Specs & Final Download Link -->
+        <aside class="details-sidebar">
+          <span class="eyebrow">DOWNLOAD PACKAGE</span>
+
+          <dl class="specs-list">
+            <div>
+              <dt>File Name</dt>
+              <dd>file-3-package.zip</dd>
+            </div>
+            <div>
+              <dt>Version</dt>
+              <dd>v1.0.0</dd>
+            </div>
+            <div>
+              <dt>Size</dt>
+              <dd>00.0 MB</dd>
+            </div>
+            <div>
+              <dt>Updated</dt>
+              <dd>Placeholder Date</dd>
+            </div>
+          </dl>
+
+          <div class="final-download-box">
+            <p>
+              Ready to get <strong>File 3</strong>? Replace the button link below with your final file path or external
+              download URL.
+            </p>
+            <!-- EDIT FINAL DOWNLOAD LINK BELOW -->
+            <a href="downloads/file-3-package.zip" class="btn btn-primary btn-full" download>
+              Download File 3 Now
+            </a>
+          </div>
+
+          <a href="guides.html" class="btn btn-outline btn-full">Read CoD Guides While Here</a>
+        </aside>
+      </div>
+
+      <!-- Keep Visitors Exploring -->
+      <section class="keep-exploring">
+        <h2>Explore More Files &amp; Pages</h2>
+        <div class="mini-links">
+          <a href="file-1.html" class="btn btn-outline">View File 1 &rarr;</a>
+          <a href="file-2.html" class="btn btn-outline">View File 2 &rarr;</a>
+          <a href="history.html" class="btn btn-outline">CoD History</a>
+          <a href="creators.html" class="btn btn-outline">Content Creators</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-accent">COD</span>
+        <span>HUB &mdash; File 3 Details Template</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="downloads.html">Downloads</a>
+        <a href="history.html">History</a>
+        <a href="story.html">Story</a>
+        <a href="creators.html">Creators</a>
+        <a href="guides.html">Guides</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
