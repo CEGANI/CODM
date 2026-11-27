@@ -547,9 +547,19 @@ a {
 }
 
 .guide-card {
+  display: flex;
+  flex-direction: column;
   padding: 1.85rem;
   border: 1px solid var(--border-color);
   background: var(--bg);
+}
+
+.guide-card .preview-block {
+  margin-top: 1.25rem;
+}
+
+.guide-card .download-actions {
+  padding-top: 1.25rem;
 }
 
 .guide-badge {
