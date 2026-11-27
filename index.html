@@ -4,275 +4,422 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OpenPack — Software &amp; Add-On Download Template</title>
+  <title>COD HUB — Downloads, History, Creators &amp; Guides</title>
   <meta name="description"
-    content="A clean, responsive template for distributing legitimate open-source software, utilities, and authorized community add-ons.">
+    content="Your complete Call of Duty hub featuring previewable downloads, franchise timeline, top content creators, and tactical guides.">
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+  <!-- Navigation Bar with Dropdown Menus -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#" class="brand" aria-label="OpenPack Home">
-        <span class="brand-mark" aria-hidden="true">OP</span>
-        <span class="brand-name">OpenPack</span>
+      <a href="#home" class="brand" aria-label="COD HUB Home">
+        <span class="brand-accent" aria-hidden="true">COD</span>
+        <span class="brand-name">HUB</span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#downloads">Downloads</a>
-        <a href="#features">Features</a>
-        <a href="#changelog">Changelog</a>
-        <a href="#verify">Verify</a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+              Downloads <span class="chevron" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="#downloads">All Downloads</a></li>
+              <li><a href="file-1.html">File 1 Details</a></li>
+              <li><a href="file-2.html">File 2 Details</a></li>
+              <li><a href="file-3.html">File 3 Details</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="#history" class="nav-link">History</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="#creators" class="nav-link">Creators</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+              Guides <span class="chevron" aria-hidden="true">&#9662;</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="#guides-beginner">Beginner Guide</a></li>
+              <li><a href="#guides-loadouts">Best Loadouts &amp; Holds</a></li>
+              <li><a href="#guides-tips">Pro Tips</a></li>
+            </ul>
+          </li>
+        </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
       <div class="container hero-inner">
-        <p class="eyebrow">MIT Licensed &bull; Template v1.0.0</p>
-        <h1>Clean Software &amp; Add-On Distribution</h1>
-        <p class="hero-subtitle">
-          A lightweight, accessible download portal template for open-source tools,
-          desktop utilities, and authorized community add-ons—complete with SHA-256
-          checksums and release notes.
+        <span class="eyebrow">CALL OF DUTY COMMUNITY HUB</span>
+        <h1>Everything Call of Duty, <span class="text-highlight">all in one place.</span></h1>
+        <p class="hero-lead">
+          Explore our featured download library with inline video previews, revisit the franchise timeline since 2003,
+          discover top Call of Duty creators, and sharpen your gameplay with practical guides.
         </p>
         <div class="hero-actions">
-          <a href="#downloads" class="btn btn-primary">Browse Releases</a>
-          <a href="#verify" class="btn btn-secondary">Verify Checksums</a>
+          <a href="#downloads" class="btn btn-primary">Explore Downloads</a>
+          <a href="#guides" class="btn btn-outline">Read Guides</a>
         </div>
-        <div class="hero-meta" role="list">
-          <div class="meta-item" role="listitem">
-            <span class="meta-label">Latest Release</span>
-            <span class="meta-value">v2.4.1</span>
+
+        <div class="hero-stats" role="list">
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">2003</span>
+            <span class="stat-label">Franchise Created</span>
           </div>
-          <div class="meta-item" role="listitem">
-            <span class="meta-label">License</span>
-            <span class="meta-value">MIT Open Source</span>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">Inline</span>
+            <span class="stat-label">Video Previews</span>
           </div>
-          <div class="meta-item" role="listitem">
-            <span class="meta-label">Platforms</span>
-            <span class="meta-value">Windows, macOS, Linux</span>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">4 Pillars</span>
+            <span class="stat-label">Downloads, History, Creators &amp; Guides</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="downloads" class="section">
+    <!-- DOWNLOADS SECTION (MAIN FEATURE - REUSABLE TEMPLATE) -->
+    <section id="downloads" class="section section-bordered">
       <div class="container">
         <div class="section-header">
           <div>
-            <h2>Download Packages</h2>
-            <p class="section-subtitle">Select your target platform. Replace placeholder URLs with your hosted release
-              artifacts.</p>
-          </div>
-          <div class="filter-group" role="group" aria-label="Filter by platform">
-            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
-            <button type="button" class="filter-btn" data-filter="windows">Windows</button>
-            <button type="button" class="filter-btn" data-filter="macos">macOS</button>
-            <button type="button" class="filter-btn" data-filter="linux">Linux</button>
-            <button type="button" class="filter-btn" data-filter="source">Source</button>
+            <span class="eyebrow">FEATURED LIBRARY</span>
+            <h2>Downloads</h2>
+            <p class="section-subtitle">
+              Watch each preview inline before opening its dedicated details page for full specs and the download link.
+            </p>
           </div>
         </div>
 
-        <div class="cards-grid" id="download-cards">
-          <article class="card" data-platform="windows">
-            <div class="card-top">
-              <span class="badge">Windows 10/11 (x64)</span>
-              <span class="version-tag">v2.4.1</span>
+        <div class="downloads-grid">
+          <!-- ========== DOWNLOAD ITEM TEMPLATE START (Duplicate this <article> for File 4, File 5, etc.) ========== -->
+          <article class="download-card">
+            <div class="download-head">
+              <span class="item-index">01</span>
+              <h3>File 1</h3>
             </div>
-            <h3>Desktop (.exe)</h3>
-            <p class="card-desc">Standard signed installer package with automatic PATH configuration and uninstaller.
+
+            <p class="download-desc">
+              Placeholder short description for File 1. Replace this text with a quick summary of what this file includes
+              and why visitors should check it out.
             </p>
-            <dl class="card-specs">
-              <div>
-                <dt>File</dt>
-                <dd>openpack-2.4.1-win64.exe</dd>
-              </div>
-              <div>
-                <dt>Size</dt>
-                <dd>18.4 MB</dd>
-              </div>
-            </dl>
-            <div class="checksum-box">
-              <code class="checksum-text"
-                title="Placeholder SHA-256">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code>
-              <button type="button" class="copy-btn"
-                data-copy="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-                aria-label="Copy Windows SHA-256 checksum">Copy</button>
-            </div>
-            <button type="button" class="btn btn-primary btn-full download-trigger"
-              data-package="openpack-2.4.1-win64.exe">
-              Download Installer
-            </button>
-          </article>
 
-          <article class="card" data-platform="macos">
-            <div class="card-top">
-              <span class="badge">macOS Universal</span>
-              <span class="version-tag">v2.4.1</span>
-            </div>
-            <h3>Apple Disk Image (.dmg)</h3>
-            <p class="card-desc">Universal binary supporting both Apple Silicon (arm64) and Intel (x86_64) Macs.</p>
-            <dl class="card-specs">
-              <div>
-                <dt>File</dt>
-                <dd>openpack-2.4.1-universal.dmg</dd>
+            <div class="preview-block">
+              <span class="preview-label">Preview</span>
+              <div class="video-frame">
+                <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
+                  controlsList="nofullscreen nodownload" disablePictureInPicture>
+                  <!-- EDIT VIDEO FILE PATH BELOW -->
+                  <source src="videos/file-1-preview.mp4" type="video/mp4">
+                  Your browser does not support inline HTML5 video.
+                </video>
               </div>
-              <div>
-                <dt>Size</dt>
-                <dd>21.2 MB</dd>
-              </div>
-            </dl>
-            <div class="checksum-box">
-              <code class="checksum-text"
-                title="Placeholder SHA-256">8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4</code>
-              <button type="button" class="copy-btn"
-                data-copy="8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4"
-                aria-label="Copy macOS SHA-256 checksum">Copy</button>
+              <p class="video-hint">Video source: <code>videos/file-1-preview.mp4</code></p>
             </div>
-            <button type="button" class="btn btn-primary btn-full download-trigger"
-              data-package="openpack-2.4.1-universal.dmg">
-              Download DMG
-            </button>
-          </article>
 
-          <article class="card" data-platform="linux">
-            <div class="card-top">
-              <span class="badge">Linux (x64)</span>
-              <span class="version-tag">v2.4.1</span>
+            <div class="download-actions">
+              <!-- REDIRECTS TO DEDICATED DETAILS PAGE (DOES NOT START DOWNLOAD) -->
+              <a href="file-1.html" class="btn btn-primary btn-full">Download</a>
             </div>
-            <h3>Portable AppImage</h3>
-            <p class="card-desc">Self-contained executable image compatible with major Linux distributions.</p>
-            <dl class="card-specs">
-              <div>
-                <dt>File</dt>
-                <dd>openpack-2.4.1-x86_64.AppImage</dd>
-              </div>
-              <div>
-                <dt>Size</dt>
-                <dd>16.9 MB</dd>
-              </div>
-            </dl>
-            <div class="checksum-box">
-              <code class="checksum-text"
-                title="Placeholder SHA-256">2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae</code>
-              <button type="button" class="copy-btn"
-                data-copy="2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
-                aria-label="Copy Linux SHA-256 checksum">Copy</button>
-            </div>
-            <button type="button" class="btn btn-primary btn-full download-trigger"
-              data-package="openpack-2.4.1-x86_64.AppImage">
-              Download AppImage
-            </button>
           </article>
+          <!-- ========== DOWNLOAD ITEM TEMPLATE END ========== -->
 
-          <article class="card" data-platform="source">
-            <div class="card-top">
-              <span class="badge">Source Code</span>
-              <span class="version-tag">v2.4.1</span>
+          <!-- ========== DOWNLOAD ITEM TEMPLATE START ========== -->
+          <article class="download-card">
+            <div class="download-head">
+              <span class="item-index">02</span>
+              <h3>File 2</h3>
             </div>
-            <h3>Source Archive (.tar.gz)</h3>
-            <p class="card-desc">Complete auditable source code and build instructions for building locally.</p>
-            <dl class="card-specs">
-              <div>
-                <dt>File</dt>
-                <dd>openpack-2.4.1-src.tar.gz</dd>
+
+            <p class="download-desc">
+              Placeholder short description for File 2. Add a concise overview here so visitors know what to expect
+              before clicking through.
+            </p>
+
+            <div class="preview-block">
+              <span class="preview-label">Preview</span>
+              <div class="video-frame">
+                <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
+                  controlsList="nofullscreen nodownload" disablePictureInPicture>
+                  <!-- EDIT VIDEO FILE PATH BELOW -->
+                  <source src="videos/file-2-preview.mp4" type="video/mp4">
+                  Your browser does not support inline HTML5 video.
+                </video>
               </div>
-              <div>
-                <dt>Size</dt>
-                <dd>2.8 MB</dd>
-              </div>
-            </dl>
-            <div class="checksum-box">
-              <code class="checksum-text"
-                title="Placeholder SHA-256">4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a</code>
-              <button type="button" class="copy-btn"
-                data-copy="4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
-                aria-label="Copy Source SHA-256 checksum">Copy</button>
+              <p class="video-hint">Video source: <code>videos/file-2-preview.mp4</code></p>
             </div>
-            <button type="button" class="btn btn-secondary btn-full download-trigger"
-              data-package="openpack-2.4.1-src.tar.gz">
-              Download Source
-            </button>
+
+            <div class="download-actions">
+              <!-- REDIRECTS TO DEDICATED DETAILS PAGE (DOES NOT START DOWNLOAD) -->
+              <a href="file-2.html" class="btn btn-primary btn-full">Download</a>
+            </div>
           </article>
+          <!-- ========== DOWNLOAD ITEM TEMPLATE END ========== -->
+
+          <!-- ========== DOWNLOAD ITEM TEMPLATE START ========== -->
+          <article class="download-card">
+            <div class="download-head">
+              <span class="item-index">03</span>
+              <h3>File 3</h3>
+            </div>
+
+            <p class="download-desc">
+              Placeholder short description for File 3. Swap this placeholder with your own description and upload your
+              matching preview clip.
+            </p>
+
+            <div class="preview-block">
+              <span class="preview-label">Preview</span>
+              <div class="video-frame">
+                <video class="preview-video" controls playsinline webkit-playsinline preload="metadata"
+                  controlsList="nofullscreen nodownload" disablePictureInPicture>
+                  <!-- EDIT VIDEO FILE PATH BELOW -->
+                  <source src="videos/file-3-preview.mp4" type="video/mp4">
+                  Your browser does not support inline HTML5 video.
+                </video>
+              </div>
+              <p class="video-hint">Video source: <code>videos/file-3-preview.mp4</code></p>
+            </div>
+
+            <div class="download-actions">
+              <!-- REDIRECTS TO DEDICATED DETAILS PAGE (DOES NOT START DOWNLOAD) -->
+              <a href="file-3.html" class="btn btn-primary btn-full">Download</a>
+            </div>
+          </article>
+          <!-- ========== DOWNLOAD ITEM TEMPLATE END ========== -->
         </div>
       </div>
     </section>
 
-    <section id="features" class="section section-alt">
+    <!-- HISTORY & TIMELINE SECTION -->
+    <section id="history" class="section section-bordered">
       <div class="container">
-        <h2>Template Highlights</h2>
-        <div class="features-grid">
-          <div class="feature-item">
-            <h3>Transparent Verification</h3>
-            <p>Each package includes a copyable SHA-256 digest so users can confirm file integrity before installation.
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">FRANCHISE ORIGINS</span>
+            <h2>History &amp; Timeline</h2>
+            <p class="section-subtitle">
+              Created in 2003 by Infinity Ward and published by Activision, Call of Duty grew from a PC World War II
+              shooter into one of gaming's biggest franchises.
             </p>
-          </div>
-          <div class="feature-item">
-            <h3>Zero Tracking Scripts</h3>
-            <p>Pure HTML, CSS, and vanilla JavaScript with no third-party ad networks, pop-ups, or external trackers.
-            </p>
-          </div>
-          <div class="feature-item">
-            <h3>Responsive &amp; Accessible</h3>
-            <p>Keyboard-friendly navigation, clear contrast ratios, and mobile-ready layout out of the box.</p>
           </div>
         </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-year">2003</span>
+            <div class="timeline-content">
+              <h3>The Original Launch</h3>
+              <p>
+                Infinity Ward released the first <em>Call of Duty</em> on PC in October 2003, focusing on squad-based
+                World War II campaigns across American, British, and Soviet perspectives.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <span class="timeline-year">2007</span>
+            <div class="timeline-content">
+              <h3>Modern Warfare Reshapes Multiplayer</h3>
+              <p>
+                <em>Call of Duty 4: Modern Warfare</em> shifted to a contemporary setting and introduced Create-a-Class,
+                perks, killstreaks, and persistent XP progression that set the standard for modern shooters.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <span class="timeline-year">2008 &ndash; 2012</span>
+            <div class="timeline-content">
+              <h3>Zombies, MW2 &amp; Black Ops Era</h3>
+              <p>
+                Treyarch introduced the Zombies mode in <em>World at War</em> (2008), followed by blockbuster multiplayer
+                milestones in <em>Modern Warfare 2</em> (2009), <em>Black Ops</em> (2010), and <em>Black Ops II</em> (2012).
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <span class="timeline-year">2019</span>
+            <div class="timeline-content">
+              <h3>Cross-Play &amp; Call of Duty: Mobile</h3>
+              <p>
+                <em>Modern Warfare (2019)</em> brought a new engine, Gunsmith customization, and cross-platform play,
+                while <em>Call of Duty: Mobile</em> brought iconic maps and modes to smartphones worldwide.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <span class="timeline-year">2020 &ndash; Present</span>
+            <div class="timeline-content">
+              <h3>Warzone &amp; Unified Seasonal Ecosystems</h3>
+              <p>
+                Free-to-play battle royale <em>Call of Duty: Warzone</em> launched in 2020, connecting annual titles
+                through shared seasonal progression, ranked playlists, and global esports.
+              </p>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section id="verify" class="section">
-      <div class="container verify-box">
-        <div>
-          <h2>How to Verify Downloads</h2>
-          <p class="section-subtitle">Users can confirm downloaded files match your published SHA-256 checksums using
-            built-in OS tools.</p>
-        </div>
-        <div class="code-grid">
-          <div class="code-card">
-            <span class="code-label">Windows (PowerShell)</span>
-            <pre><code>Get-FileHash .\openpack-2.4.1-win64.exe -Algorithm SHA256</code></pre>
-          </div>
-          <div class="code-card">
-            <span class="code-label">macOS / Linux</span>
-            <pre><code>shasum -a 256 openpack-2.4.1-x86_64.AppImage</code></pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="changelog" class="section section-alt">
+    <!-- CONTENT CREATORS SECTION -->
+    <section id="creators" class="section section-bordered">
       <div class="container">
-        <h2>Release History</h2>
-        <ul class="changelog-list">
-          <li class="changelog-item">
-            <div class="changelog-head">
-              <strong>v2.4.1</strong>
-              <time datetime="2026-11-20">November 20, 2026</time>
-            </div>
-            <p>Improved installer startup speed, updated dependency lockfiles, and resolved a high-DPI scaling issue.
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">COMMUNITY VOICES</span>
+            <h2>CoD Content Creators</h2>
+            <p class="section-subtitle">
+              Popular creators known for competitive highlights, weapon testing, Warzone drops, and Call of Duty Mobile
+              mastery.
             </p>
-          </li>
-          <li class="changelog-item">
-            <div class="changelog-head">
-              <strong>v2.4.0</strong>
-              <time datetime="2026-10-12">October 12, 2026</time>
+          </div>
+        </div>
+
+        <div class="creators-grid">
+          <article class="creator-card">
+            <div class="creator-top">
+              <span class="creator-tag">Competitive / Variety</span>
             </div>
-            <p>Added universal macOS builds, reproducible tarball packaging, and keyboard shortcut customization.</p>
-          </li>
-        </ul>
+            <h3>Scump</h3>
+            <p>World Champion and longtime face of competitive Call of Duty, known for watch parties and multiplayer streams.</p>
+            <span class="creator-platform">YouTube &bull; Twitch</span>
+          </article>
+
+          <article class="creator-card">
+            <div class="creator-top">
+              <span class="creator-tag">Stats &amp; Loadouts</span>
+            </div>
+            <h3>JGOD</h3>
+            <p>Deep-dive weapon testing, TTK breakdowns, patch-note analysis, and practical Warzone class builds.</p>
+            <span class="creator-platform">YouTube &bull; Twitch</span>
+          </article>
+
+          <article class="creator-card">
+            <div class="creator-top">
+              <span class="creator-tag">Warzone / High-Kill</span>
+            </div>
+            <h3>Swagg</h3>
+            <p>Fast-paced Warzone gameplay, aggressive movement showcases, and daily meta loadout experiments.</p>
+            <span class="creator-platform">YouTube &bull; Twitch</span>
+          </article>
+
+          <article class="creator-card">
+            <div class="creator-top">
+              <span class="creator-tag">COD Mobile</span>
+            </div>
+            <h3>iFerg</h3>
+            <p>One of the biggest Call of Duty: Mobile creators, covering ranked grinds, challenges, and weapon builds.</p>
+            <span class="creator-platform">YouTube</span>
+          </article>
+
+          <article class="creator-card">
+            <div class="creator-top">
+              <span class="creator-tag">COD Mobile / Esports</span>
+            </div>
+            <h3>Bobby Plays</h3>
+            <p>Daily COD Mobile news, tournament casting, community reactions, and ranked gameplay breakdowns.</p>
+            <span class="creator-platform">YouTube &bull; Twitch</span>
+          </article>
+
+          <article class="creator-card">
+            <div class="creator-top">
+              <span class="creator-tag">Tactical / Coaching</span>
+            </div>
+            <h3>TeeP</h3>
+            <p>Former pro player sharing high-IQ team positioning, map rotations, and calm clutch decision-making.</p>
+            <span class="creator-platform">Twitch &bull; YouTube</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GUIDES SECTION -->
+    <section id="guides" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">PLAYBOOK</span>
+            <h2>Guides, Loadouts &amp; Tips</h2>
+            <p class="section-subtitle">
+              Practical fundamentals to help new and returning players win more gunfights and control the map.
+            </p>
+          </div>
+        </div>
+
+        <div class="guides-grid">
+          <article id="guides-beginner" class="guide-card">
+            <span class="guide-badge">01 / BEGINNER GUIDE</span>
+            <h3>Start With Clean Settings &amp; Map Sense</h3>
+            <ul class="guide-list">
+              <li><strong>Adjust FOV &amp; Sensitivity:</strong> Raise Field of View slightly for wider peripheral vision, and pick a sensitivity where you can comfortably snap 180 degrees without overshooting.</li>
+              <li><strong>Read the Minimap:</strong> Glance at the minimap after every engagement to spot teammate positions and predict where enemy spawns are shifting.</li>
+              <li><strong>Play Cover-to-Cover:</strong> Avoid sprinting through open lanes; move from head-glitch or hard cover to the next piece of cover.</li>
+            </ul>
+          </article>
+
+          <article id="guides-loadouts" class="guide-card">
+            <span class="guide-badge">02 / BEST LOADOUTS &amp; HOLDS</span>
+            <h3>Balanced Builds &amp; Key Map Holds</h3>
+            <ul class="guide-list">
+              <li><strong>Flex Assault Rifle:</strong> Pair a low-recoil AR (optic + recoil control barrel + extended mag) with a fast-handling backup or launcher for mid-range lane control.</li>
+              <li><strong>Aggressive SMG:</strong> Prioritize ADS speed, sprint-to-fire time, and strafe mobility to clear tight buildings and contest hardpoints.</li>
+              <li><strong>Anchor Holds:</strong> On Hardpoint or Domination, hold power angles behind waist-high cover overlooking the next objective rotation rather than sitting exposed inside the hill.</li>
+            </ul>
+          </article>
+
+          <article id="guides-tips" class="guide-card">
+            <span class="guide-badge">03 / TACTICAL TIPS</span>
+            <h3>Win More 1v1 Gunfights</h3>
+            <ul class="guide-list">
+              <li><strong>Crosshair Centering:</strong> Keep your reticle aimed at chest/head height around every corner before you peek so your first shot lands faster.</li>
+              <li><strong>Lead With Utility:</strong> Use stun, flash, or smoke grenades to break entrenched defenders instead of dry-peeking sniper lanes.</li>
+              <li><strong>Reload Discipline:</strong> Duck behind cover before reloading and avoid habitual reloads after firing only a few bullets.</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>OpenPack Template &mdash; Replace placeholder metadata and links with your legitimate project assets.</p>
-      <p class="footer-note">Released under the MIT License.</p>
+      <div class="footer-brand">
+        <span class="brand-accent">COD</span>
+        <span>HUB &mdash; Unofficial Community Resource &amp; Download Template</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#history">History</a>
+        <a href="#creators">Creators</a>
+        <a href="#guides">Guides</a>
+      </nav>
     </div>
   </footer>
-
-  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="script.js"></script>
 </body>
