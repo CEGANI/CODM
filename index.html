@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenPack — Software &amp; Add-On Download Template</title>
+  <meta name="description"
+    content="A clean, responsive template for distributing legitimate open-source software, utilities, and authorized community add-ons.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="OpenPack Home">
+        <span class="brand-mark" aria-hidden="true">OP</span>
+        <span class="brand-name">OpenPack</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#downloads">Downloads</a>
+        <a href="#features">Features</a>
+        <a href="#changelog">Changelog</a>
+        <a href="#verify">Verify</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">MIT Licensed &bull; Template v1.0.0</p>
+        <h1>Clean Software &amp; Add-On Distribution</h1>
+        <p class="hero-subtitle">
+          A lightweight, accessible download portal template for open-source tools,
+          desktop utilities, and authorized community add-ons—complete with SHA-256
+          checksums and release notes.
+        </p>
+        <div class="hero-actions">
+          <a href="#downloads" class="btn btn-primary">Browse Releases</a>
+          <a href="#verify" class="btn btn-secondary">Verify Checksums</a>
+        </div>
+        <div class="hero-meta" role="list">
+          <div class="meta-item" role="listitem">
+            <span class="meta-label">Latest Release</span>
+            <span class="meta-value">v2.4.1</span>
+          </div>
+          <div class="meta-item" role="listitem">
+            <span class="meta-label">License</span>
+            <span class="meta-value">MIT Open Source</span>
+          </div>
+          <div class="meta-item" role="listitem">
+            <span class="meta-label">Platforms</span>
+            <span class="meta-value">Windows, macOS, Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Download Packages</h2>
+            <p class="section-subtitle">Select your target platform. Replace placeholder URLs with your hosted release
+              artifacts.</p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter by platform">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="windows">Windows</button>
+            <button type="button" class="filter-btn" data-filter="macos">macOS</button>
+            <button type="button" class="filter-btn" data-filter="linux">Linux</button>
+            <button type="button" class="filter-btn" data-filter="source">Source</button>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="download-cards">
+          <article class="card" data-platform="windows">
+            <div class="card-top">
+              <span class="badge">Windows 10/11 (x64)</span>
+              <span class="version-tag">v2.4.1</span>
+            </div>
+            <h3>Desktop (.exe)</h3>
+            <p class="card-desc">Standard signed installer package with automatic PATH configuration and uninstaller.
+            </p>
+            <dl class="card-specs">
+              <div>
+                <dt>File</dt>
+                <dd>openpack-2.4.1-win64.exe</dd>
+              </div>
+              <div>
+                <dt>Size</dt>
+                <dd>18.4 MB</dd>
+              </div>
+            </dl>
+            <div class="checksum-box">
+              <code class="checksum-text"
+                title="Placeholder SHA-256">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code>
+              <button type="button" class="copy-btn"
+                data-copy="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                aria-label="Copy Windows SHA-256 checksum">Copy</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-full download-trigger"
+              data-package="openpack-2.4.1-win64.exe">
+              Download Installer
+            </button>
+          </article>
+
+          <article class="card" data-platform="macos">
+            <div class="card-top">
+              <span class="badge">macOS Universal</span>
+              <span class="version-tag">v2.4.1</span>
+            </div>
+            <h3>Apple Disk Image (.dmg)</h3>
+            <p class="card-desc">Universal binary supporting both Apple Silicon (arm64) and Intel (x86_64) Macs.</p>
+            <dl class="card-specs">
+              <div>
+                <dt>File</dt>
+                <dd>openpack-2.4.1-universal.dmg</dd>
+              </div>
+              <div>
+                <dt>Size</dt>
+                <dd>21.2 MB</dd>
+              </div>
+            </dl>
+            <div class="checksum-box">
+              <code class="checksum-text"
+                title="Placeholder SHA-256">8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4</code>
+              <button type="button" class="copy-btn"
+                data-copy="8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4"
+                aria-label="Copy macOS SHA-256 checksum">Copy</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-full download-trigger"
+              data-package="openpack-2.4.1-universal.dmg">
+              Download DMG
+            </button>
+          </article>
+
+          <article class="card" data-platform="linux">
+            <div class="card-top">
+              <span class="badge">Linux (x64)</span>
+              <span class="version-tag">v2.4.1</span>
+            </div>
+            <h3>Portable AppImage</h3>
+            <p class="card-desc">Self-contained executable image compatible with major Linux distributions.</p>
+            <dl class="card-specs">
+              <div>
+                <dt>File</dt>
+                <dd>openpack-2.4.1-x86_64.AppImage</dd>
+              </div>
+              <div>
+                <dt>Size</dt>
+                <dd>16.9 MB</dd>
+              </div>
+            </dl>
+            <div class="checksum-box">
+              <code class="checksum-text"
+                title="Placeholder SHA-256">2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae</code>
+              <button type="button" class="copy-btn"
+                data-copy="2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+                aria-label="Copy Linux SHA-256 checksum">Copy</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-full download-trigger"
+              data-package="openpack-2.4.1-x86_64.AppImage">
+              Download AppImage
+            </button>
+          </article>
+
+          <article class="card" data-platform="source">
+            <div class="card-top">
+              <span class="badge">Source Code</span>
+              <span class="version-tag">v2.4.1</span>
+            </div>
+            <h3>Source Archive (.tar.gz)</h3>
+            <p class="card-desc">Complete auditable source code and build instructions for building locally.</p>
+            <dl class="card-specs">
+              <div>
+                <dt>File</dt>
+                <dd>openpack-2.4.1-src.tar.gz</dd>
+              </div>
+              <div>
+                <dt>Size</dt>
+                <dd>2.8 MB</dd>
+              </div>
+            </dl>
+            <div class="checksum-box">
+              <code class="checksum-text"
+                title="Placeholder SHA-256">4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a</code>
+              <button type="button" class="copy-btn"
+                data-copy="4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+                aria-label="Copy Source SHA-256 checksum">Copy</button>
+            </div>
+            <button type="button" class="btn btn-secondary btn-full download-trigger"
+              data-package="openpack-2.4.1-src.tar.gz">
+              Download Source
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <h2>Template Highlights</h2>
+        <div class="features-grid">
+          <div class="feature-item">
+            <h3>Transparent Verification</h3>
+            <p>Each package includes a copyable SHA-256 digest so users can confirm file integrity before installation.
+            </p>
+          </div>
+          <div class="feature-item">
+            <h3>Zero Tracking Scripts</h3>
+            <p>Pure HTML, CSS, and vanilla JavaScript with no third-party ad networks, pop-ups, or external trackers.
+            </p>
+          </div>
+          <div class="feature-item">
+            <h3>Responsive &amp; Accessible</h3>
+            <p>Keyboard-friendly navigation, clear contrast ratios, and mobile-ready layout out of the box.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="verify" class="section">
+      <div class="container verify-box">
+        <div>
+          <h2>How to Verify Downloads</h2>
+          <p class="section-subtitle">Users can confirm downloaded files match your published SHA-256 checksums using
+            built-in OS tools.</p>
+        </div>
+        <div class="code-grid">
+          <div class="code-card">
+            <span class="code-label">Windows (PowerShell)</span>
+            <pre><code>Get-FileHash .\openpack-2.4.1-win64.exe -Algorithm SHA256</code></pre>
+          </div>
+          <div class="code-card">
+            <span class="code-label">macOS / Linux</span>
+            <pre><code>shasum -a 256 openpack-2.4.1-x86_64.AppImage</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="changelog" class="section section-alt">
+      <div class="container">
+        <h2>Release History</h2>
+        <ul class="changelog-list">
+          <li class="changelog-item">
+            <div class="changelog-head">
+              <strong>v2.4.1</strong>
+              <time datetime="2026-11-20">November 20, 2026</time>
+            </div>
+            <p>Improved installer startup speed, updated dependency lockfiles, and resolved a high-DPI scaling issue.
+            </p>
+          </li>
+          <li class="changelog-item">
+            <div class="changelog-head">
+              <strong>v2.4.0</strong>
+              <time datetime="2026-10-12">October 12, 2026</time>
+            </div>
+            <p>Added universal macOS builds, reproducible tarball packaging, and keyboard shortcut customization.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>OpenPack Template &mdash; Replace placeholder metadata and links with your legitimate project assets.</p>
+      <p class="footer-note">Released under the MIT License.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
